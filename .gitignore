@@ -1,0 +1,9 @@
+*.zip
+.env*
+__pycache__/
+.ipynb_checkpoints/
+data/
+*.jpg
+*.jpeg
+*.png
+!figures/*.png

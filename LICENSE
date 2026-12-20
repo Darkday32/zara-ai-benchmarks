@@ -1,0 +1,7 @@
+Code (src/, notebooks/): MIT License — Copyright (c) 2026 Ndavi Victor / FaidaFlow (Kikao Creatives).
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to including this notice. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Article text and figures: CC BY 4.0 — attribute Dr Ndavi Victor / Zara SkinAI.
+
+Data: aggregate result CSVs in results/ are provided for research verification.
+PASSION dataset: third-party clinical dataset. Publication/redistribution terms are PENDING CONFIRMATION. No PASSION images, manifests, subject identifiers or row-level predictions are included in this repository. Do not infer PASSION licence terms from this repository; obtain the dataset and its terms from its official source.

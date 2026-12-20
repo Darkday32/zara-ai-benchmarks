@@ -1,0 +1,4 @@
+model,images,subjects,accuracy,accuracy_ci_lower,accuracy_ci_upper,balanced_accuracy,balanced_accuracy_ci_lower,balanced_accuracy_ci_upper,macro_f1,macro_f1_ci_lower,macro_f1_ci_upper
+MedSigLIP,986,330,0.4777,0.4133,0.5434,0.4279,0.3967,0.4578,0.359,0.3156,0.3987
+SigLIP 2,986,330,0.388438,0.342432,0.433856,0.400499,0.357841,0.440849,0.38454,0.336952,0.425896
+MONET,986,330,0.3164,0.258434,0.375719,0.2659,0.23659,0.298319,0.2469,0.210724,0.284032
